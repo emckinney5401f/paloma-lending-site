@@ -1,0 +1,43 @@
+# Paloma Lending
+
+> Paloma Lending LLC (NMLS #2924163) is a mortgage company based in downtown Amarillo, Texas, helping people buy, build, and refinance homes. It lends in Texas only. Tagline: "Home is our instinct."
+
+## Key facts
+
+- Company: Paloma Lending LLC, NMLS #2924163
+- Texas: Regulated by the Texas Department of Savings and Mortgage Lending (SML). Licensed (Texas – SML 2924163)
+- Where we lend: Texas only
+- Office: 402 SE 6th Avenue, Suite 700, Amarillo, TX 79101
+- Phone: 806-392-9912 x 103
+- Email: mariah@palomalending.com
+- Mortgage Loan Originator: Mariah Ward, Head of Mortgage Operations & Mortgage Loan Originator, NMLS #2770616
+- Apply online: https://paloma.my1003app.com/register
+- NMLS Consumer Access: https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/2924163
+- Equal Housing Opportunity
+
+## Pages
+
+- [Home](https://palomalending.com/): Paloma Lending is a mortgage company in downtown Amarillo, Texas, for buying, building, and refinancing a home in the Texas Panhandle.
+- [Buying a home](https://palomalending.com/buy.html): What to expect when you finance a home purchase in Texas, from first conversation to closing.
+- [Building a new home](https://palomalending.com/build.html): How construction-to-permanent financing works in Texas, with any builder you choose.
+- [Refinancing](https://palomalending.com/refinance.html): When a refinance may make sense, Texas home equity basics, and what to ask before you decide.
+- [Loan programs](https://palomalending.com/loan-programs.html): Plain-language overview of Conventional, FHA, VA, USDA, jumbo, and construction-to-permanent loans, plus home equity lines of credit (HELOC).
+- [Payment calculator](https://palomalending.com/calculator.html): Estimate a monthly home payment with your own rate, property taxes, insurance, HOA, and mortgage insurance. For illustration only.
+- [What's my home worth?](https://palomalending.com/home-value.html): A rough home value range for the Amarillo area from public listing data. Not an appraisal or broker price opinion.
+- [For Realtors](https://palomalending.com/realtors.html): A downtown Amarillo lender for local agents: clear communication, scenario help, and no referral fees.
+- [About](https://palomalending.com/about.html): Paloma Lending is a mortgage company based in downtown Amarillo, Texas.
+- [Contact](https://palomalending.com/contact.html): Questions about buying, building, or refinancing? Call or email Mariah Ward at Paloma Lending, or start an application online.
+- [Learn](https://palomalending.com/learn.html): Plain-language guides to buying, building, and refinancing a home in Texas.
+
+## Licensing and policies
+
+- [Licensing & disclosures](https://palomalending.com/licensing.html): Company information, licensing, and required disclosures for Paloma Lending.
+- [Privacy](https://palomalending.com/privacy.html): Privacy | Paloma Lending, Amarillo, Texas.
+- [Terms of use](https://palomalending.com/terms.html): Terms of use | Paloma Lending, Amarillo, Texas.
+- [Accessibility](https://palomalending.com/accessibility.html): Accessibility | Paloma Lending, Amarillo, Texas.
+- [Specials](https://palomalending.com/specials.html): Specials from Paloma Lending are coming soon.
+
+## Optional
+
+- [Full text of the main pages](https://palomalending.com/llms-full.txt): Plain-text content of the Paloma Lending website pages.
+- [Sitemap](https://palomalending.com/sitemap.xml): XML sitemap of all pages.
